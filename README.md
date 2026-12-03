@@ -13,7 +13,7 @@
 
 ## Overview
 
-DeaCube is a spatial music composition software that aims to simplify its process by:
+DeaCube is spatial music-composition software that simplifies songwriting by:
 
 1. Handling the "music theory" semantics by pre-tuning chord selection to a genre
 2. Following a building-block design, where measures are blocks and sections are islands
@@ -117,3 +117,11 @@ There is no Test Runner suite.
 ## Acknowledgements
 
 [MeltySynth](https://github.com/sinshu/meltysynth) (MIT) for the SoundFont synthesizer, [GeneralUser GS](https://www.schristiancollins.com/generaluser) by S. Christian Collins for the instrument bank, [Fredoka](https://github.com/google/fonts/tree/main/ofl/fredoka) and [Bangers](https://github.com/google/fonts/tree/main/ofl/bangers) (SIL OFL) for the type, [Google Gemini](https://aistudio.google.com) for chord generation, [Tonecraft](https://experiments.withgoogle.com/tonecraft), Melatonin, Mix Universe and *Spider-Man: Into the Spider-Verse* for inspiration, and Unity for the sequencer environment.
+
+## License
+
+DeaCube's own code is released under the [MIT License](LICENSE). Third-party code and assets in this repository keep their own licenses:
+
+- [JUCE](AudioCube/JUCE/LICENSE.md) (vendored in `AudioCube/JUCE/`, used only by the earlier native prototype in `AudioCube/`) is dual-licensed under AGPLv3 and the commercial JUCE licence, so builds of that prototype fall under JUCE's terms.
+- [MeltySynth](AudioCube_Unity/Assets/DeaCube/Audio/MeltySynth/LICENSE-MeltySynth.txt) is MIT.
+- The [GeneralUser GS](https://www.schristiancollins.com/generaluser) SoundFont keeps S. Christian Collins's license, and Fredoka and Bangers keep the SIL Open Font License (`OFL.txt` beside each font).

@@ -1,0 +1,3 @@
+# Third-party code vendored into the repo: keep it out of GitHub's language stats
+AudioCube/JUCE/** linguist-vendored
+AudioCube_Unity/Assets/DeaCube/Audio/MeltySynth/** linguist-vendored
